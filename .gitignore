@@ -6,8 +6,10 @@ broadcast/
 # secrets and run data (never commit)
 .env
 .env.*
+!.env.example
 *.key
 rescue-plan.json
+dryrun-report.json
 assets*.json
 nft-*.json
 erc20-tokens.json

@@ -1,0 +1,15 @@
+{
+  "name": "evm-rescue-7702",
+  "version": "1.0.0",
+  "description": "EIP-7702 delegate and scripts for atomic batched wallet rescue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "forge build"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.57.16",
+    "@scure/bip39": "^1.6.0"
+  }
+}
