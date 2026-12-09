@@ -1,0 +1,16 @@
+# build output
+out/
+cache/
+broadcast/
+
+# secrets and run data (never commit)
+.env
+.env.*
+*.key
+rescue-plan.json
+assets*.json
+nft-*.json
+erc20-tokens.json
+
+# deps
+node_modules/
